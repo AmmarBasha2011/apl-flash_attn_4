@@ -1,20 +1,20 @@
 {
-  "name": "flash_attn_4",
-  "package": "flash-attn-4",
-  "version": "1.0.0",
-  "title": "مكتبة flash_attn_4 — مكتبة flash_attn للغة APL للغة APL",
-  "description": "مكتبة flash_attn للغة APL. كلمات عربية للغة APL تلف حزمة flash_attn.",
-  "entry": "flash_attn_4_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flash-attn-4"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flash_attn_4"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flash_attn_4"
+ "name": "flash_attn_4",
+ "package": "flash-attn-4",
+ "version": "1.0.0",
+ "title": "مكتبة flash_attn_4 للغة APL",
+ "description": "مكتبة flash_attn للغة APL. كلمات عربية للغة APL تلف حزمة flash_attn.",
+ "entry": "flash_attn_4_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flash-attn-4"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flash_attn_4"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flash_attn_4"
 }
