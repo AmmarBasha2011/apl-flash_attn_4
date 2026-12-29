@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة flash_attn_4 للغة APL
 
 مكتبة flash_attn للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flash_attn`.
